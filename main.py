@@ -64,7 +64,7 @@ def x(b,z):
 def q(b,d,a,y,n):
  C[0]+=1
  if n>=40:return 0
- w=e(b)if d==0 else-e(b)
+ w=(e(b)if d==0 else-e(b))+4
  if w>=y:return y
  if w>a:a=w
  o=[z for z in M(b,d)if z[1]]
